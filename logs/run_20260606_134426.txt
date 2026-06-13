@@ -1,0 +1,128 @@
+13:44:27 [INFO] Autonomous controller running. Press Q to quit.
+13:44:27 [INFO] Handshake → ('192.168.0.103', 6000)
+13:44:27 [INFO] Paired with 'turtlebot4_lite_1'
+13:44:27 [INFO] Receiving telemetry…
+13:44:48 [WARNING] OBSTACLE FRONT_RIGHT | front=0.28m left=0.279 right=1.408
+13:44:49 [INFO] Obstacle recovery complete → MOVING
+13:44:53 [DEBUG] Side-right correction (d=0.18m)
+13:44:53 [DEBUG] Side-right correction (d=0.18m)
+13:44:53 [DEBUG] Side-right correction (d=0.18m)
+13:44:53 [DEBUG] Side-right correction (d=0.16m)
+13:44:53 [DEBUG] Side-right correction (d=0.17m)
+13:44:53 [DEBUG] Side-right correction (d=0.17m)
+13:44:53 [DEBUG] Side-right correction (d=0.17m)
+13:44:53 [DEBUG] Side-right correction (d=0.17m)
+13:44:53 [DEBUG] Side-right correction (d=0.19m)
+13:44:53 [DEBUG] Side-right correction (d=0.19m)
+13:44:54 [DEBUG] Side-right correction (d=0.18m)
+13:44:54 [DEBUG] Side-right correction (d=0.18m)
+13:44:54 [DEBUG] Side-right correction (d=0.18m)
+13:44:54 [DEBUG] Side-right correction (d=0.18m)
+13:44:54 [DEBUG] Side-right correction (d=0.18m)
+13:44:54 [DEBUG] Side-right correction (d=0.18m)
+13:44:54 [DEBUG] Side-right correction (d=0.18m)
+13:44:54 [DEBUG] Side-right correction (d=0.18m)
+13:44:54 [DEBUG] Side-right correction (d=0.17m)
+13:44:54 [DEBUG] Side-right correction (d=0.17m)
+13:44:54 [DEBUG] Side-right correction (d=0.17m)
+13:44:54 [DEBUG] Side-right correction (d=0.17m)
+13:44:55 [DEBUG] Side-right correction (d=0.19m)
+13:44:55 [DEBUG] Side-right correction (d=0.19m)
+13:44:55 [DEBUG] Side-right correction (d=0.19m)
+13:44:55 [WARNING] OBSTACLE FRONT_LEFT | front=0.19m left=0.181 right=0.234
+13:44:56 [INFO] Obstacle recovery complete → MOVING
+13:44:56 [WARNING] OBSTACLE FRONT_RIGHT | front=0.27m left=0.221 right=0.229
+13:44:57 [INFO] Obstacle recovery complete → MOVING
+13:44:58 [DEBUG] Side-right correction (d=0.19m)
+13:44:58 [DEBUG] Side-right correction (d=0.18m)
+13:44:58 [DEBUG] Side-right correction (d=0.18m)
+13:44:58 [DEBUG] Side-right correction (d=0.18m)
+13:44:58 [DEBUG] Side-right correction (d=0.18m)
+13:44:58 [DEBUG] Side-left correction (d=0.18m)
+13:44:58 [DEBUG] Side-left correction (d=0.18m)
+13:44:58 [DEBUG] Side-left correction (d=0.18m)
+13:44:59 [DEBUG] Side-left correction (d=0.18m)
+13:44:59 [DEBUG] Side-right correction (d=0.19m)
+13:45:00 [DEBUG] Side-right correction (d=0.17m)
+13:45:00 [DEBUG] Side-right correction (d=0.20m)
+13:45:00 [DEBUG] Side-right correction (d=0.20m)
+13:45:00 [DEBUG] Side-right correction (d=0.20m)
+13:45:00 [DEBUG] Side-right correction (d=0.20m)
+13:45:00 [DEBUG] Side-right correction (d=0.20m)
+13:45:00 [DEBUG] Side-right correction (d=0.20m)
+13:45:00 [DEBUG] Side-right correction (d=0.20m)
+13:45:00 [WARNING] OBSTACLE FRONT_RIGHT | front=0.21m left=0.204 right=0.281
+13:45:02 [INFO] Obstacle recovery complete → MOVING
+13:45:02 [WARNING] OBSTACLE FRONT_RIGHT | front=0.25m left=0.223 right=2.588
+13:45:03 [INFO] Obstacle recovery complete → MOVING
+13:45:03 [WARNING] OBSTACLE FRONT_RIGHT | front=0.28m left=0.277 right=1.166
+13:45:05 [INFO] Obstacle recovery complete → MOVING
+13:45:05 [WARNING] OBSTACLE FRONT_RIGHT | front=0.27m left=0.277 right=0.68
+13:45:07 [INFO] Obstacle recovery complete → MOVING
+13:45:07 [DEBUG] Side-left correction (d=0.19m)
+13:45:07 [WARNING] OBSTACLE FRONT_RIGHT | front=0.30m left=0.26 right=0.383
+13:45:08 [INFO] Obstacle recovery complete → MOVING
+13:45:08 [WARNING] OBSTACLE FRONT_LEFT | front=0.24m left=None right=0.298
+13:45:10 [INFO] Obstacle recovery complete → MOVING
+13:45:10 [WARNING] OBSTACLE FRONT_LEFT | front=0.19m left=0.183 right=0.231
+13:45:11 [INFO] Obstacle recovery complete → MOVING
+13:45:11 [WARNING] OBSTACLE FRONT_LEFT | front=0.22m left=0.187 right=None
+13:45:13 [INFO] Obstacle recovery complete → MOVING
+13:45:13 [WARNING] OBSTACLE FRONT_LEFT | front=0.20m left=0.179 right=0.226
+13:45:14 [INFO] Obstacle recovery complete → MOVING
+13:45:14 [DEBUG] Side-left correction (d=0.17m)
+13:45:14 [DEBUG] Side-left correction (d=0.17m)
+13:45:14 [WARNING] OBSTACLE FRONT_LEFT | front=0.17m left=0.181 right=0.164
+13:45:16 [INFO] Obstacle recovery complete → MOVING
+13:45:16 [WARNING] OBSTACLE FRONT_LEFT | front=0.24m left=0.193 right=2.2
+13:45:17 [INFO] Obstacle recovery complete → MOVING
+13:45:17 [DEBUG] Side-left correction (d=0.17m)
+13:45:17 [DEBUG] Side-left correction (d=0.17m)
+13:45:17 [DEBUG] Side-left correction (d=0.17m)
+13:45:17 [DEBUG] Side-left correction (d=0.17m)
+13:45:17 [DEBUG] Side-left correction (d=0.17m)
+13:45:17 [DEBUG] Side-left correction (d=0.17m)
+13:45:17 [DEBUG] Side-left correction (d=0.17m)
+13:45:18 [WARNING] OBSTACLE FRONT_RIGHT | front=0.18m left=0.205 right=3.888
+13:45:19 [INFO] Obstacle recovery complete → MOVING
+13:45:19 [WARNING] OBSTACLE FRONT_LEFT | front=0.31m left=0.197 right=0.477
+13:45:20 [INFO] Obstacle recovery complete → MOVING
+13:45:21 [DEBUG] Side-left correction (d=0.20m)
+13:45:21 [DEBUG] Side-left correction (d=0.20m)
+13:45:21 [WARNING] OBSTACLE FRONT_RIGHT | front=0.20m left=0.222 right=2.156
+13:45:22 [INFO] Obstacle recovery complete → MOVING
+13:45:22 [WARNING] OBSTACLE FRONT_LEFT | front=0.29m left=0.194 right=1.42
+13:45:23 [INFO] Obstacle recovery complete → MOVING
+13:45:23 [WARNING] OBSTACLE FRONT_RIGHT | front=0.23m left=0.215 right=1.25
+13:45:25 [INFO] Obstacle recovery complete → MOVING
+13:45:25 [WARNING] OBSTACLE FRONT_RIGHT | front=0.24m left=0.251 right=2.164
+13:45:26 [INFO] Obstacle recovery complete → MOVING
+13:45:26 [WARNING] OBSTACLE FRONT_RIGHT | front=0.26m left=0.256 right=0.544
+13:45:27 [INFO] Obstacle recovery complete → MOVING
+13:45:28 [WARNING] OBSTACLE FRONT_LEFT | front=0.34m left=0.924 right=0.299
+13:45:29 [INFO] Obstacle recovery complete → MOVING
+13:45:29 [WARNING] OBSTACLE FRONT_RIGHT | front=0.24m left=0.237 right=0.279
+13:45:30 [INFO] Obstacle recovery complete → MOVING
+13:45:31 [DEBUG] Side-right correction (d=0.18m)
+13:45:31 [DEBUG] Side-right correction (d=0.17m)
+13:45:31 [DEBUG] Side-right correction (d=0.20m)
+13:45:31 [DEBUG] Side-right correction (d=0.20m)
+13:45:31 [DEBUG] Side-right correction (d=0.20m)
+13:45:32 [DEBUG] Side-right correction (d=0.16m)
+13:45:32 [DEBUG] Side-right correction (d=0.16m)
+13:45:32 [DEBUG] Side-right correction (d=0.19m)
+13:45:32 [DEBUG] Side-right correction (d=0.17m)
+13:45:32 [DEBUG] Side-right correction (d=0.17m)
+13:45:32 [DEBUG] Side-right correction (d=0.17m)
+13:45:32 [DEBUG] Side-right correction (d=0.17m)
+13:45:32 [WARNING] OBSTACLE FRONT_RIGHT | front=0.30m left=0.842 right=0.17
+13:45:33 [INFO] Obstacle recovery complete → MOVING
+13:45:34 [DEBUG] Side-right correction (d=0.19m)
+13:45:34 [DEBUG] Side-right correction (d=0.19m)
+13:45:34 [DEBUG] Side-left correction (d=0.20m)
+13:45:34 [DEBUG] Side-left correction (d=0.20m)
+13:45:34 [DEBUG] Side-left correction (d=0.20m)
+13:45:34 [DEBUG] Side-left correction (d=0.20m)
+13:45:34 [WARNING] OBSTACLE FRONT_RIGHT | front=0.27m left=0.235 right=0.299
+13:45:34 [INFO] Interrupted by user.
+13:45:34 [INFO] Done. Checkpoints: []

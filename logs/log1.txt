@@ -1,0 +1,10 @@
+QFontDatabase: Cannot find font directory /home/joel/Proyectos/computer_vision/turtlebot_4/venv/lib/python3.14/site-packages/cv2/qt/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+QFontDatabase: Cannot find font directory /home/joel/Proyectos/computer_vision/turtlebot_4/venv/lib/python3.14/site-packages/cv2/qt/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+QFontDatabase: Cannot find font directory /home/joel/Proyectos/computer_vision/turtlebot_4/venv/lib/python3.14/site-packages/cv2/qt/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+QFontDatabase: Cannot find font directory /home/joel/Proyectos/computer_vision/turtlebot_4/venv/lib/python3.14/site-packages/cv2/qt/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+QFontDatabase: Cannot find font directory /home/joel/Proyectos/computer_vision/turtlebot_4/venv/lib/python3.14/site-packages/cv2/qt/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.

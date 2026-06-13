@@ -1,0 +1,9 @@
+18:00:38 [INFO] [RL] Cargando modelo PPO: models/ppo_turtlebot.zip
+18:00:40 [INFO] [MAIN] RL agent activo — aprendizaje online habilitado
+18:00:40 [INFO] Controller threads started.
+18:00:40 [INFO] Controller running. Q para salir.
+18:00:40 [INFO] Handshake → ('192.168.0.103', 6000)
+18:00:40 [INFO] Paired with 'turtlebot4_lite_1'
+18:00:40 [INFO] Receiving telemetry…
+18:00:41 [INFO] [RL] Modelo guardado: models/ppo_turtlebot.zip
+18:00:41 [INFO] Controller stopped. Checkpoints: []

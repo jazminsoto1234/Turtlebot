@@ -1,0 +1,182 @@
+{
+  "total_episodes": 16,
+  "total_rl_steps": 4800,
+  "total_checkpoints": 1,
+  "best_ep_reward": 67.99999999999999,
+  "sessions": [
+    {
+      "id": "20260608_180248",
+      "episodes": 0,
+      "rl_steps": 0,
+      "checkpoints": 0,
+      "duration_min": 0.1
+    },
+    {
+      "id": "20260608_180332",
+      "episodes": 0,
+      "rl_steps": 0,
+      "checkpoints": 0,
+      "duration_min": 0.0
+    },
+    {
+      "id": "20260608_182002",
+      "episodes": 8,
+      "rl_steps": 2400,
+      "checkpoints": 0,
+      "duration_min": 2.1
+    },
+    {
+      "id": "20260608_191812",
+      "episodes": 8,
+      "rl_steps": 2400,
+      "checkpoints": 1,
+      "duration_min": 3.3
+    }
+  ],
+  "episode_log": [
+    {
+      "ep": 1,
+      "session": "20260608_182002",
+      "reward": 21.0,
+      "steps": 300,
+      "reason": "timeout",
+      "dur_s": 13.1,
+      "cps": 0
+    },
+    {
+      "ep": 2,
+      "session": "20260608_182002",
+      "reward": 26.0,
+      "steps": 300,
+      "reason": "timeout",
+      "dur_s": 10.4,
+      "cps": 0
+    },
+    {
+      "ep": 3,
+      "session": "20260608_182002",
+      "reward": 27.0,
+      "steps": 300,
+      "reason": "timeout",
+      "dur_s": 10.6,
+      "cps": 0
+    },
+    {
+      "ep": 4,
+      "session": "20260608_182002",
+      "reward": 36.0,
+      "steps": 300,
+      "reason": "timeout",
+      "dur_s": 10.4,
+      "cps": 0
+    },
+    {
+      "ep": 5,
+      "session": "20260608_182002",
+      "reward": 43.0,
+      "steps": 300,
+      "reason": "timeout",
+      "dur_s": 10.3,
+      "cps": 0
+    },
+    {
+      "ep": 6,
+      "session": "20260608_182002",
+      "reward": 41.0,
+      "steps": 300,
+      "reason": "timeout",
+      "dur_s": 14.3,
+      "cps": 0
+    },
+    {
+      "ep": 7,
+      "session": "20260608_182002",
+      "reward": 37.0,
+      "steps": 300,
+      "reason": "timeout",
+      "dur_s": 31.7,
+      "cps": 0
+    },
+    {
+      "ep": 8,
+      "session": "20260608_182002",
+      "reward": 40.0,
+      "steps": 300,
+      "reason": "timeout",
+      "dur_s": 11.2,
+      "cps": 0
+    },
+    {
+      "ep": 9,
+      "session": "20260608_191812",
+      "reward": 42.0,
+      "steps": 300,
+      "reason": "timeout",
+      "dur_s": 20.2,
+      "cps": 0
+    },
+    {
+      "ep": 10,
+      "session": "20260608_191812",
+      "reward": 39.0,
+      "steps": 300,
+      "reason": "timeout",
+      "dur_s": 13.5,
+      "cps": 0
+    },
+    {
+      "ep": 11,
+      "session": "20260608_191812",
+      "reward": 42.0,
+      "steps": 300,
+      "reason": "timeout",
+      "dur_s": 39.7,
+      "cps": 0
+    },
+    {
+      "ep": 12,
+      "session": "20260608_191812",
+      "reward": 43.0,
+      "steps": 300,
+      "reason": "timeout",
+      "dur_s": 27.6,
+      "cps": 0
+    },
+    {
+      "ep": 13,
+      "session": "20260608_191812",
+      "reward": 41.0,
+      "steps": 300,
+      "reason": "timeout",
+      "dur_s": 18.2,
+      "cps": 0
+    },
+    {
+      "ep": 14,
+      "session": "20260608_191812",
+      "reward": 42.0,
+      "steps": 300,
+      "reason": "timeout",
+      "dur_s": 15.3,
+      "cps": 0
+    },
+    {
+      "ep": 15,
+      "session": "20260608_191812",
+      "reward": 44.0,
+      "steps": 300,
+      "reason": "timeout",
+      "dur_s": 22.1,
+      "cps": 0
+    },
+    {
+      "ep": 16,
+      "session": "20260608_191812",
+      "reward": 68.0,
+      "steps": 300,
+      "reason": "timeout",
+      "dur_s": 20.9,
+      "cps": 1
+    }
+  ]
+}

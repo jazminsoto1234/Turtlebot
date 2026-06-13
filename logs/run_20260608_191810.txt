@@ -1,0 +1,1386 @@
+19:18:10 [INFO] [SESSION] Stats cargadas — 8 eps | 2400 pasos RL
+19:18:10 [INFO] [SESSION] Stats cargadas — 8 eps | 2400 pasos RL
+19:18:10 [INFO] [RL] Cargando modelo PPO: models/ppo_turtlebot.zip
+19:18:10 [INFO] [RL] Cargando modelo PPO: models/ppo_turtlebot.zip
+19:18:12 [INFO] [MAIN] RL agent activo — aprendizaje online habilitado
+19:18:12 [INFO] [MAIN] RL agent activo — aprendizaje online habilitado
+19:18:12 [INFO] Controller threads started.
+19:18:12 [INFO] Handshake → ('192.168.0.103', 6000)
+19:18:12 [INFO] Controller threads started.
+19:18:12 [INFO] Handshake → ('192.168.0.103', 6000)
+19:18:12 [INFO] [SESSION] Sesión 20260608_191812 iniciada. Total histórico: 8 eps. Ctrl+C o Q para terminar.
+19:18:12 [INFO] [SESSION] Sesión 20260608_191812 iniciada. Total histórico: 8 eps. Ctrl+C o Q para terminar.
+19:18:12 [INFO] [SESSION] ── Episodio 9 iniciando ──
+19:18:12 [INFO] [SESSION] ── Episodio 9 iniciando ──
+19:18:12 [INFO] Paired with 'turtlebot4_lite_1'
+19:18:12 [INFO] Paired with 'turtlebot4_lite_1'
+19:18:12 [INFO] Receiving telemetry…
+19:18:12 [INFO] Receiving telemetry…
+19:18:13 [WARNING] OBSTACLE FRONT_LEFT | front=0.20m L=2.308 R=0.414
+19:18:13 [WARNING] OBSTACLE FRONT_LEFT | front=0.20m L=2.308 R=0.414
+19:18:15 [INFO] Obstacle recovery done → MOVING
+19:18:15 [INFO] Obstacle recovery done → MOVING
+19:18:15 [WARNING] OBSTACLE FRONT_LEFT | front=0.33m L=None R=0.46
+19:18:15 [WARNING] OBSTACLE FRONT_LEFT | front=0.33m L=None R=0.46
+19:18:16 [INFO] Obstacle recovery done → MOVING
+19:18:16 [INFO] Obstacle recovery done → MOVING
+19:18:17 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=0
+19:18:17 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=0
+19:18:17 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=5
+19:18:17 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=5
+19:18:17 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=10
+19:18:17 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=10
+19:18:18 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=15
+19:18:18 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=15
+19:18:18 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=20
+19:18:18 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=20
+19:18:18 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=25
+19:18:18 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=25
+19:18:18 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=30
+19:18:18 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=30
+19:18:18 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=35
+19:18:18 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=35
+19:18:18 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=40
+19:18:18 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=40
+19:18:19 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=45
+19:18:19 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=45
+19:18:19 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=50
+19:18:19 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=50
+19:18:19 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=55
+19:18:19 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=55
+19:18:19 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=60
+19:18:19 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=60
+19:18:19 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=65
+19:18:19 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=65
+19:18:20 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=70
+19:18:20 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=70
+19:18:20 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=75
+19:18:20 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=75
+19:18:20 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=80
+19:18:20 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=80
+19:18:20 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=85
+19:18:20 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=85
+19:18:20 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=90
+19:18:20 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=90
+19:18:20 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=95
+19:18:20 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=95
+19:18:21 [DEBUG] RL → SHARP_RIGHT v=0.00 w=-1.80 steps=100
+19:18:21 [DEBUG] RL → SHARP_RIGHT v=0.00 w=-1.80 steps=100
+19:18:21 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=105
+19:18:21 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=105
+19:18:21 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=110
+19:18:21 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=110
+19:18:21 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=115
+19:18:21 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=115
+19:18:21 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=120
+19:18:21 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=120
+19:18:21 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=125
+19:18:21 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=125
+19:18:21 [INFO] RED → STOPPED
+19:18:21 [INFO] RED → STOPPED
+19:18:23 [WARNING] OBSTACLE FRONT_RIGHT | front=0.30m L=0.892 R=1.086
+19:18:23 [WARNING] OBSTACLE FRONT_RIGHT | front=0.30m L=0.892 R=1.086
+19:18:25 [INFO] Obstacle recovery done → MOVING
+19:18:25 [INFO] Obstacle recovery done → MOVING
+19:18:25 [WARNING] [RL] rollout_buffer.add error: index 128 is out of bounds for axis 0 with size 128
+19:18:25 [WARNING] [RL] rollout_buffer.add error: index 128 is out of bounds for axis 0 with size 128
+19:18:25 [WARNING] [RL] rollout_buffer.add error: index 128 is out of bounds for axis 0 with size 128
+19:18:25 [WARNING] [RL] rollout_buffer.add error: index 128 is out of bounds for axis 0 with size 128
+19:18:26 [INFO] [RL] PPO update #1 | ep=0 global_step=130
+19:18:26 [INFO] [RL] PPO update #1 | ep=0 global_step=130
+19:18:26 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=130
+19:18:26 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=130
+19:18:27 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=135
+19:18:27 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=135
+19:18:27 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=140
+19:18:27 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=140
+19:18:27 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=145
+19:18:27 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=145
+19:18:27 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=150
+19:18:27 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=150
+19:18:27 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=155
+19:18:27 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=155
+19:18:27 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=160
+19:18:27 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=160
+19:18:28 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=165
+19:18:28 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=165
+19:18:28 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=170
+19:18:28 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=170
+19:18:28 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=175
+19:18:28 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=175
+19:18:28 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=180
+19:18:28 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=180
+19:18:28 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=185
+19:18:28 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=185
+19:18:29 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=190
+19:18:29 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=190
+19:18:29 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=195
+19:18:29 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=195
+19:18:29 [DEBUG] RL → SHARP_RIGHT v=0.00 w=-1.80 steps=200
+19:18:29 [DEBUG] RL → SHARP_RIGHT v=0.00 w=-1.80 steps=200
+19:18:29 [DEBUG] RL → SHARP_RIGHT v=0.00 w=-1.80 steps=205
+19:18:29 [DEBUG] RL → SHARP_RIGHT v=0.00 w=-1.80 steps=205
+19:18:29 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=210
+19:18:29 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=210
+19:18:29 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=215
+19:18:29 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=215
+19:18:30 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=220
+19:18:30 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=220
+19:18:30 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=225
+19:18:30 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=225
+19:18:30 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=230
+19:18:30 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=230
+19:18:30 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=235
+19:18:30 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=235
+19:18:30 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=240
+19:18:30 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=240
+19:18:31 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=245
+19:18:31 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=245
+19:18:31 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=250
+19:18:31 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=250
+19:18:31 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=255
+19:18:31 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=255
+19:18:31 [WARNING] [RL] train error: 
+19:18:31 [WARNING] [RL] train error: 
+19:18:31 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=260
+19:18:31 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=260
+19:18:31 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=265
+19:18:31 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=265
+19:18:32 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=270
+19:18:32 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=270
+19:18:32 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=275
+19:18:32 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=275
+19:18:32 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=280
+19:18:32 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=280
+19:18:32 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=285
+19:18:32 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=285
+19:18:32 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=290
+19:18:32 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=290
+19:18:32 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=295
+19:18:32 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=295
+19:18:33 [INFO] [RL] Ep 1 | timeout | pasos=300 reward=42.0
+19:18:33 [INFO] [RL] Ep 1 | timeout | pasos=300 reward=42.0
+19:18:33 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=300
+19:18:33 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=300
+19:18:33 [INFO] [SESSION] Ep 9 | timeout | reward=42.0  steps=300  dur=20.2s  cps_totales=0
+19:18:33 [INFO] [SESSION] Ep 9 | timeout | reward=42.0  steps=300  dur=20.2s  cps_totales=0
+19:18:33 [INFO] [RL] Modelo guardado: models/ppo_turtlebot.zip
+19:18:33 [INFO] [RL] Modelo guardado: models/ppo_turtlebot.zip
+19:18:33 [INFO] [RECOVERY] backup=0.3s  turn=0.5s
+19:18:33 [INFO] [RECOVERY] backup=0.3s  turn=0.5s
+19:18:34 [INFO] [RECOVERY] done
+19:18:34 [INFO] [RECOVERY] done
+19:18:34 [INFO] [SESSION] ── Episodio 11 iniciando ──
+19:18:34 [INFO] [SESSION] ── Episodio 11 iniciando ──
+19:18:35 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=300
+19:18:35 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=300
+19:18:35 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=305
+19:18:35 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=305
+19:18:35 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=310
+19:18:35 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=310
+19:18:35 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=315
+19:18:35 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=315
+19:18:35 [WARNING] OBSTACLE FRONT_LEFT | front=0.17m L=1.316 R=0.82
+19:18:35 [WARNING] OBSTACLE FRONT_LEFT | front=0.17m L=1.316 R=0.82
+19:18:36 [INFO] Obstacle recovery done → MOVING
+19:18:36 [INFO] Obstacle recovery done → MOVING
+19:18:37 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=320
+19:18:37 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=320
+19:18:37 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=325
+19:18:37 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=325
+19:18:37 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=330
+19:18:37 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=330
+19:18:37 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=335
+19:18:37 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=335
+19:18:37 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=340
+19:18:37 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=340
+19:18:37 [DEBUG] RL → SHARP_RIGHT v=0.00 w=-1.80 steps=345
+19:18:37 [DEBUG] RL → SHARP_RIGHT v=0.00 w=-1.80 steps=345
+19:18:38 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=350
+19:18:38 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=350
+19:18:38 [DEBUG] RL → SHARP_LEFT v=0.00 w=1.80 steps=355
+19:18:38 [DEBUG] RL → SHARP_LEFT v=0.00 w=1.80 steps=355
+19:18:38 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=360
+19:18:38 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=360
+19:18:38 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=365
+19:18:38 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=365
+19:18:38 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=370
+19:18:38 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=370
+19:18:38 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=375
+19:18:38 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=375
+19:18:39 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=380
+19:18:39 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=380
+19:18:39 [WARNING] [RL] rollout_buffer.add error: index 128 is out of bounds for axis 0 with size 128
+19:18:39 [WARNING] [RL] rollout_buffer.add error: index 128 is out of bounds for axis 0 with size 128
+19:18:39 [INFO] [RL] PPO update #2 | ep=1 global_step=385
+19:18:39 [INFO] [RL] PPO update #2 | ep=1 global_step=385
+19:18:39 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=385
+19:18:39 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=385
+19:18:39 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=390
+19:18:39 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=390
+19:18:39 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=395
+19:18:39 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=395
+19:18:40 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=400
+19:18:40 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=400
+19:18:40 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=405
+19:18:40 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=405
+19:18:40 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=410
+19:18:40 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=410
+19:18:40 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=415
+19:18:40 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=415
+19:18:40 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=420
+19:18:40 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=420
+19:18:41 [DEBUG] RL → SHARP_RIGHT v=0.00 w=-1.80 steps=425
+19:18:41 [DEBUG] RL → SHARP_RIGHT v=0.00 w=-1.80 steps=425
+19:18:41 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=430
+19:18:41 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=430
+19:18:41 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=435
+19:18:41 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=435
+19:18:41 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=440
+19:18:41 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=440
+19:18:41 [WARNING] OBSTACLE FRONT_RIGHT | front=0.32m L=1.082 R=1.714
+19:18:41 [WARNING] OBSTACLE FRONT_RIGHT | front=0.32m L=1.082 R=1.714
+19:18:42 [INFO] Obstacle recovery done → MOVING
+19:18:42 [INFO] Obstacle recovery done → MOVING
+19:18:43 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=445
+19:18:43 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=445
+19:18:43 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=450
+19:18:43 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=450
+19:18:43 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=455
+19:18:43 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=455
+19:18:43 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=460
+19:18:43 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=460
+19:18:43 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=465
+19:18:43 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=465
+19:18:43 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=470
+19:18:43 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=470
+19:18:44 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=475
+19:18:44 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=475
+19:18:44 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=480
+19:18:44 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=480
+19:18:44 [DEBUG] RL → SHARP_RIGHT v=0.00 w=-1.80 steps=485
+19:18:44 [DEBUG] RL → SHARP_RIGHT v=0.00 w=-1.80 steps=485
+19:18:44 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=490
+19:18:44 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=490
+19:18:44 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=495
+19:18:44 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=495
+19:18:44 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=500
+19:18:44 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=500
+19:18:45 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=505
+19:18:45 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=505
+19:18:45 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=510
+19:18:45 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=510
+19:18:45 [WARNING] [RL] train error: 
+19:18:45 [WARNING] [RL] train error: 
+19:18:45 [INFO] [RL] Modelo guardado: models/ppo_turtlebot.zip
+19:18:45 [INFO] [RL] Modelo guardado: models/ppo_turtlebot.zip
+19:18:45 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=515
+19:18:45 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=515
+19:18:45 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=520
+19:18:45 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=520
+19:18:45 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=525
+19:18:45 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=525
+19:18:46 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=530
+19:18:46 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=530
+19:18:46 [DEBUG] RL → SHARP_RIGHT v=0.00 w=-1.80 steps=535
+19:18:46 [DEBUG] RL → SHARP_RIGHT v=0.00 w=-1.80 steps=535
+19:18:46 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=540
+19:18:46 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=540
+19:18:46 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=545
+19:18:46 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=545
+19:18:46 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=550
+19:18:46 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=550
+19:18:46 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=555
+19:18:46 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=555
+19:18:47 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=560
+19:18:47 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=560
+19:18:47 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=565
+19:18:47 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=565
+19:18:47 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=570
+19:18:47 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=570
+19:18:47 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=575
+19:18:47 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=575
+19:18:47 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=580
+19:18:47 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=580
+19:18:47 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=585
+19:18:47 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=585
+19:18:48 [DEBUG] RL → SHARP_RIGHT v=0.00 w=-1.80 steps=590
+19:18:48 [DEBUG] RL → SHARP_RIGHT v=0.00 w=-1.80 steps=590
+19:18:48 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=595
+19:18:48 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=595
+19:18:48 [INFO] [RL] Ep 2 | timeout | pasos=300 reward=39.0
+19:18:48 [INFO] [RL] Ep 2 | timeout | pasos=300 reward=39.0
+19:18:48 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=600
+19:18:48 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=600
+19:18:48 [INFO] [SESSION] Ep 11 | timeout | reward=39.0  steps=300  dur=13.5s  cps_totales=0
+19:18:48 [INFO] [SESSION] Ep 11 | timeout | reward=39.0  steps=300  dur=13.5s  cps_totales=0
+19:18:48 [INFO] [RL] Modelo guardado: models/ppo_turtlebot.zip
+19:18:48 [INFO] [RL] Modelo guardado: models/ppo_turtlebot.zip
+19:18:48 [INFO] [RECOVERY] backup=0.3s  turn=0.5s
+19:18:48 [INFO] [RECOVERY] backup=0.3s  turn=0.5s
+19:18:49 [INFO] [RECOVERY] done
+19:18:49 [INFO] [RECOVERY] done
+19:18:50 [INFO] [SESSION] ── Episodio 13 iniciando ──
+19:18:50 [INFO] [SESSION] ── Episodio 13 iniciando ──
+19:18:50 [INFO] RED → STOPPED
+19:18:50 [INFO] RED → STOPPED
+19:19:07 [WARNING] OBSTACLE FRONT_LEFT | front=0.23m L=None R=0.514
+19:19:07 [WARNING] OBSTACLE FRONT_LEFT | front=0.23m L=None R=0.514
+19:19:08 [INFO] Obstacle recovery done → MOVING
+19:19:08 [INFO] Obstacle recovery done → MOVING
+19:19:08 [INFO] RED → STOPPED
+19:19:08 [INFO] RED → STOPPED
+19:19:10 [WARNING] OBSTACLE FRONT_LEFT | front=0.18m L=0.146 R=0.223
+19:19:10 [WARNING] OBSTACLE FRONT_LEFT | front=0.18m L=0.146 R=0.223
+19:19:11 [INFO] Obstacle recovery done → MOVING
+19:19:11 [INFO] Obstacle recovery done → MOVING
+19:19:11 [WARNING] OBSTACLE FRONT_RIGHT | front=0.12m L=1.084 R=1.438
+19:19:11 [WARNING] OBSTACLE FRONT_RIGHT | front=0.12m L=1.084 R=1.438
+19:19:13 [INFO] Obstacle recovery done → MOVING
+19:19:13 [INFO] Obstacle recovery done → MOVING
+19:19:13 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=600
+19:19:13 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=600
+19:19:13 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=605
+19:19:13 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=605
+19:19:13 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=610
+19:19:13 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=610
+19:19:13 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=615
+19:19:13 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=615
+19:19:14 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=620
+19:19:14 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=620
+19:19:14 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=625
+19:19:14 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=625
+19:19:14 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=630
+19:19:14 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=630
+19:19:14 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=635
+19:19:14 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=635
+19:19:15 [INFO] [RL] PPO update #3 | ep=2 global_step=640
+19:19:15 [INFO] [RL] PPO update #3 | ep=2 global_step=640
+19:19:15 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=640
+19:19:15 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=640
+19:19:15 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=645
+19:19:15 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=645
+19:19:15 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=650
+19:19:15 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=650
+19:19:15 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=655
+19:19:15 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=655
+19:19:15 [INFO] RED → STOPPED
+19:19:15 [INFO] RED → STOPPED
+19:19:18 [WARNING] OBSTACLE FRONT_LEFT | front=0.33m L=1.026 R=0.65
+19:19:18 [WARNING] OBSTACLE FRONT_LEFT | front=0.33m L=1.026 R=0.65
+19:19:19 [INFO] Obstacle recovery done → MOVING
+19:19:19 [INFO] Obstacle recovery done → MOVING
+19:19:20 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=660
+19:19:20 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=660
+19:19:20 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=665
+19:19:20 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=665
+19:19:20 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=670
+19:19:20 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=670
+19:19:20 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=675
+19:19:20 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=675
+19:19:20 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=680
+19:19:20 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=680
+19:19:20 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=685
+19:19:20 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=685
+19:19:21 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=690
+19:19:21 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=690
+19:19:21 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=695
+19:19:21 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=695
+19:19:21 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=700
+19:19:21 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=700
+19:19:21 [DEBUG] RL → SHARP_LEFT v=0.00 w=1.80 steps=705
+19:19:21 [DEBUG] RL → SHARP_LEFT v=0.00 w=1.80 steps=705
+19:19:21 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=710
+19:19:21 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=710
+19:19:21 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=715
+19:19:21 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=715
+19:19:22 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=720
+19:19:22 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=720
+19:19:22 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=725
+19:19:22 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=725
+19:19:22 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=730
+19:19:22 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=730
+19:19:22 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=735
+19:19:22 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=735
+19:19:22 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=740
+19:19:22 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=740
+19:19:23 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=745
+19:19:23 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=745
+19:19:23 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=750
+19:19:23 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=750
+19:19:23 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=755
+19:19:23 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=755
+19:19:23 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=760
+19:19:23 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=760
+19:19:23 [DEBUG] RL → SHARP_LEFT v=0.00 w=1.80 steps=765
+19:19:23 [DEBUG] RL → SHARP_LEFT v=0.00 w=1.80 steps=765
+19:19:23 [WARNING] [RL] rollout_buffer.add error: index 128 is out of bounds for axis 0 with size 128
+19:19:23 [WARNING] [RL] rollout_buffer.add error: index 128 is out of bounds for axis 0 with size 128
+19:19:23 [WARNING] [RL] rollout_buffer.add error: index 128 is out of bounds for axis 0 with size 128
+19:19:23 [WARNING] [RL] rollout_buffer.add error: index 128 is out of bounds for axis 0 with size 128
+19:19:24 [INFO] [RL] PPO update #4 | ep=2 global_step=770
+19:19:24 [INFO] [RL] PPO update #4 | ep=2 global_step=770
+19:19:24 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=770
+19:19:24 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=770
+19:19:24 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=775
+19:19:24 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=775
+19:19:24 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=780
+19:19:24 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=780
+19:19:24 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=785
+19:19:24 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=785
+19:19:24 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=790
+19:19:24 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=790
+19:19:24 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=795
+19:19:24 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=795
+19:19:25 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=800
+19:19:25 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=800
+19:19:25 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=805
+19:19:25 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=805
+19:19:25 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=810
+19:19:25 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=810
+19:19:25 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=815
+19:19:25 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=815
+19:19:25 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=820
+19:19:25 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=820
+19:19:25 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=825
+19:19:25 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=825
+19:19:26 [DEBUG] RL → SHARP_RIGHT v=0.00 w=-1.80 steps=830
+19:19:26 [DEBUG] RL → SHARP_RIGHT v=0.00 w=-1.80 steps=830
+19:19:26 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=835
+19:19:26 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=835
+19:19:26 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=840
+19:19:26 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=840
+19:19:26 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=845
+19:19:26 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=845
+19:19:26 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=850
+19:19:26 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=850
+19:19:26 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=855
+19:19:26 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=855
+19:19:27 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=860
+19:19:27 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=860
+19:19:27 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=865
+19:19:27 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=865
+19:19:27 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=870
+19:19:27 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=870
+19:19:27 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=875
+19:19:27 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=875
+19:19:27 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=880
+19:19:27 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=880
+19:19:27 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=885
+19:19:27 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=885
+19:19:28 [WARNING] OBSTACLE FRONT_LEFT | front=0.17m L=0.193 R=0.552
+19:19:28 [WARNING] OBSTACLE FRONT_LEFT | front=0.17m L=0.193 R=0.552
+19:19:29 [INFO] Obstacle recovery done → MOVING
+19:19:29 [INFO] Obstacle recovery done → MOVING
+19:19:29 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=890
+19:19:29 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=890
+19:19:29 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=895
+19:19:29 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=895
+19:19:29 [WARNING] [RL] train error: 
+19:19:29 [WARNING] [RL] train error: 
+19:19:29 [INFO] [RL] Ep 3 | timeout | pasos=300 reward=42.0
+19:19:29 [INFO] [RL] Ep 3 | timeout | pasos=300 reward=42.0
+19:19:29 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=900
+19:19:29 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=900
+19:19:29 [INFO] [SESSION] Ep 13 | timeout | reward=42.0  steps=300  dur=39.7s  cps_totales=0
+19:19:29 [INFO] [SESSION] Ep 13 | timeout | reward=42.0  steps=300  dur=39.7s  cps_totales=0
+19:19:29 [INFO] [RL] Modelo guardado: models/ppo_turtlebot.zip
+19:19:29 [INFO] [RL] Modelo guardado: models/ppo_turtlebot.zip
+19:19:30 [INFO] [RECOVERY] backup=0.3s  turn=0.5s
+19:19:30 [INFO] [RECOVERY] backup=0.3s  turn=0.5s
+19:19:31 [INFO] [RECOVERY] done
+19:19:31 [INFO] [RECOVERY] done
+19:19:31 [INFO] [SESSION] ── Episodio 15 iniciando ──
+19:19:31 [INFO] [SESSION] ── Episodio 15 iniciando ──
+19:19:31 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=900
+19:19:31 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=900
+19:19:31 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=905
+19:19:31 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=905
+19:19:32 [WARNING] OBSTACLE FRONT_RIGHT | front=0.18m L=0.8 R=2.028
+19:19:32 [WARNING] OBSTACLE FRONT_RIGHT | front=0.18m L=0.8 R=2.028
+19:19:33 [INFO] Obstacle recovery done → MOVING
+19:19:33 [INFO] Obstacle recovery done → MOVING
+19:19:33 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=910
+19:19:33 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=910
+19:19:33 [WARNING] OBSTACLE FRONT_RIGHT | front=0.11m L=0.812 R=0.83
+19:19:33 [WARNING] OBSTACLE FRONT_RIGHT | front=0.11m L=0.812 R=0.83
+19:19:34 [INFO] Obstacle recovery done → MOVING
+19:19:34 [INFO] Obstacle recovery done → MOVING
+19:19:35 [DEBUG] RL → SHARP_RIGHT v=0.00 w=-1.80 steps=915
+19:19:35 [DEBUG] RL → SHARP_RIGHT v=0.00 w=-1.80 steps=915
+19:19:35 [INFO] RED → STOPPED
+19:19:35 [INFO] RED → STOPPED
+19:19:37 [WARNING] OBSTACLE FRONT_RIGHT | front=0.22m L=0.864 R=0.972
+19:19:37 [WARNING] OBSTACLE FRONT_RIGHT | front=0.22m L=0.864 R=0.972
+19:19:38 [INFO] Obstacle recovery done → MOVING
+19:19:38 [INFO] Obstacle recovery done → MOVING
+19:19:38 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=920
+19:19:38 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=920
+19:19:39 [WARNING] OBSTACLE FRONT_RIGHT | front=0.22m L=0.874 R=1.264
+19:19:39 [WARNING] OBSTACLE FRONT_RIGHT | front=0.22m L=0.874 R=1.264
+19:19:40 [INFO] Obstacle recovery done → MOVING
+19:19:40 [INFO] Obstacle recovery done → MOVING
+19:19:40 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=925
+19:19:40 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=925
+19:19:40 [WARNING] OBSTACLE FRONT_RIGHT | front=0.22m L=1.962 R=2.796
+19:19:40 [WARNING] OBSTACLE FRONT_RIGHT | front=0.22m L=1.962 R=2.796
+19:19:41 [INFO] Obstacle recovery done → MOVING
+19:19:41 [INFO] Obstacle recovery done → MOVING
+19:19:42 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=930
+19:19:42 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=930
+19:19:42 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=935
+19:19:42 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=935
+19:19:42 [INFO] RED → STOPPED
+19:19:42 [INFO] RED → STOPPED
+19:19:42 [WARNING] OBSTACLE FRONT_LEFT | front=0.21m L=2.06 R=0.854
+19:19:42 [WARNING] OBSTACLE FRONT_LEFT | front=0.21m L=2.06 R=0.854
+19:19:43 [INFO] Obstacle recovery done → MOVING
+19:19:43 [INFO] Obstacle recovery done → MOVING
+19:19:43 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=940
+19:19:43 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=940
+19:19:43 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=945
+19:19:43 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=945
+19:19:44 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=950
+19:19:44 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=950
+19:19:44 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=955
+19:19:44 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=955
+19:19:44 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=960
+19:19:44 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=960
+19:19:44 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=965
+19:19:44 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=965
+19:19:44 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=970
+19:19:44 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=970
+19:19:44 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=975
+19:19:44 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=975
+19:19:45 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=980
+19:19:45 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=980
+19:19:45 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=985
+19:19:45 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=985
+19:19:45 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=990
+19:19:45 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=990
+19:19:45 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=995
+19:19:45 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=995
+19:19:45 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1000
+19:19:45 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1000
+19:19:46 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=1005
+19:19:46 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=1005
+19:19:46 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1010
+19:19:46 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1010
+19:19:46 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=1015
+19:19:46 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=1015
+19:19:46 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1020
+19:19:46 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1020
+19:19:46 [WARNING] [RL] rollout_buffer.add error: index 128 is out of bounds for axis 0 with size 128
+19:19:46 [WARNING] [RL] rollout_buffer.add error: index 128 is out of bounds for axis 0 with size 128
+19:19:47 [INFO] [RL] PPO update #5 | ep=3 global_step=1025
+19:19:47 [INFO] [RL] PPO update #5 | ep=3 global_step=1025
+19:19:47 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1025
+19:19:47 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1025
+19:19:47 [INFO] [RL] Modelo guardado: models/ppo_turtlebot.zip
+19:19:47 [INFO] [RL] Modelo guardado: models/ppo_turtlebot.zip
+19:19:47 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1030
+19:19:47 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1030
+19:19:47 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1035
+19:19:47 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1035
+19:19:47 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1040
+19:19:47 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1040
+19:19:47 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1045
+19:19:47 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1045
+19:19:47 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1050
+19:19:47 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1050
+19:19:48 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1055
+19:19:48 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1055
+19:19:48 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1060
+19:19:48 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1060
+19:19:48 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1065
+19:19:48 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1065
+19:19:48 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1070
+19:19:48 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1070
+19:19:48 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1075
+19:19:48 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1075
+19:19:48 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1080
+19:19:48 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1080
+19:19:49 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1085
+19:19:49 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1085
+19:19:49 [DEBUG] RL → SHARP_LEFT v=0.00 w=1.80 steps=1090
+19:19:49 [DEBUG] RL → SHARP_LEFT v=0.00 w=1.80 steps=1090
+19:19:49 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1095
+19:19:49 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1095
+19:19:49 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1100
+19:19:49 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1100
+19:19:49 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1105
+19:19:49 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1105
+19:19:49 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1110
+19:19:49 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1110
+19:19:50 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1115
+19:19:50 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1115
+19:19:50 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1120
+19:19:50 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1120
+19:19:50 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1125
+19:19:50 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1125
+19:19:50 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1130
+19:19:50 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1130
+19:19:50 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1135
+19:19:50 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1135
+19:19:51 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1140
+19:19:51 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1140
+19:19:51 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1145
+19:19:51 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1145
+19:19:51 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1150
+19:19:51 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1150
+19:19:51 [WARNING] [RL] train error: 
+19:19:51 [WARNING] [RL] train error: 
+19:19:51 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1155
+19:19:51 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1155
+19:19:51 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1160
+19:19:51 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1160
+19:19:52 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1165
+19:19:52 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1165
+19:19:52 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1170
+19:19:52 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1170
+19:19:52 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1175
+19:19:52 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1175
+19:19:52 [INFO] RED → STOPPED
+19:19:52 [INFO] RED → STOPPED
+19:19:57 [WARNING] OBSTACLE FRONT_LEFT | front=0.21m L=0.886 R=0.766
+19:19:57 [WARNING] OBSTACLE FRONT_LEFT | front=0.21m L=0.886 R=0.766
+19:19:58 [INFO] Obstacle recovery done → MOVING
+19:19:58 [INFO] Obstacle recovery done → MOVING
+19:19:58 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1180
+19:19:58 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1180
+19:19:58 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1185
+19:19:58 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1185
+19:19:58 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1190
+19:19:58 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1190
+19:19:59 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1195
+19:19:59 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1195
+19:19:59 [INFO] [RL] Ep 4 | timeout | pasos=300 reward=43.0
+19:19:59 [INFO] [RL] Ep 4 | timeout | pasos=300 reward=43.0
+19:19:59 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1200
+19:19:59 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1200
+19:19:59 [INFO] [SESSION] Ep 15 | timeout | reward=43.0  steps=300  dur=27.6s  cps_totales=0
+19:19:59 [INFO] [SESSION] Ep 15 | timeout | reward=43.0  steps=300  dur=27.6s  cps_totales=0
+19:19:59 [INFO] [RL] Modelo guardado: models/ppo_turtlebot.zip
+19:19:59 [INFO] [RL] Modelo guardado: models/ppo_turtlebot.zip
+19:19:59 [INFO] [RECOVERY] backup=0.3s  turn=0.5s
+19:19:59 [INFO] [RECOVERY] backup=0.3s  turn=0.5s
+19:20:00 [INFO] [RECOVERY] done
+19:20:00 [INFO] [RECOVERY] done
+19:20:01 [INFO] [SESSION] ── Episodio 17 iniciando ──
+19:20:01 [INFO] [SESSION] ── Episodio 17 iniciando ──
+19:20:01 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1200
+19:20:01 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1200
+19:20:01 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1205
+19:20:01 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1205
+19:20:01 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1210
+19:20:01 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1210
+19:20:01 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1215
+19:20:01 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1215
+19:20:01 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1220
+19:20:01 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1220
+19:20:02 [DEBUG] RL → SHARP_RIGHT v=0.00 w=-1.80 steps=1225
+19:20:02 [DEBUG] RL → SHARP_RIGHT v=0.00 w=-1.80 steps=1225
+19:20:02 [INFO] RED → STOPPED
+19:20:02 [INFO] RED → STOPPED
+19:20:02 [WARNING] OBSTACLE FRONT_LEFT | front=0.31m L=6.728 R=0.602
+19:20:02 [WARNING] OBSTACLE FRONT_LEFT | front=0.31m L=6.728 R=0.602
+19:20:03 [INFO] Obstacle recovery done → MOVING
+19:20:03 [INFO] Obstacle recovery done → MOVING
+19:20:03 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1230
+19:20:03 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1230
+19:20:03 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1235
+19:20:03 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1235
+19:20:04 [WARNING] OBSTACLE FRONT_LEFT | front=0.32m L=1.89 R=0.41
+19:20:04 [WARNING] OBSTACLE FRONT_LEFT | front=0.32m L=1.89 R=0.41
+19:20:05 [INFO] Obstacle recovery done → MOVING
+19:20:05 [INFO] Obstacle recovery done → MOVING
+19:20:05 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1240
+19:20:05 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1240
+19:20:05 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1245
+19:20:05 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1245
+19:20:05 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1250
+19:20:05 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1250
+19:20:06 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=1255
+19:20:06 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=1255
+19:20:06 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1260
+19:20:06 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1260
+19:20:06 [WARNING] OBSTACLE FRONT_RIGHT | front=0.34m L=0.47 R=1.802
+19:20:06 [WARNING] OBSTACLE FRONT_RIGHT | front=0.34m L=0.47 R=1.802
+19:20:07 [INFO] Obstacle recovery done → MOVING
+19:20:07 [INFO] Obstacle recovery done → MOVING
+19:20:07 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1265
+19:20:07 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1265
+19:20:07 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1270
+19:20:07 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1270
+19:20:08 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1275
+19:20:08 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1275
+19:20:08 [WARNING] OBSTACLE FRONT_LEFT | front=0.32m L=3.004 R=0.882
+19:20:08 [WARNING] OBSTACLE FRONT_LEFT | front=0.32m L=3.004 R=0.882
+19:20:09 [INFO] Obstacle recovery done → MOVING
+19:20:09 [INFO] Obstacle recovery done → MOVING
+19:20:09 [INFO] [RL] PPO update #6 | ep=4 global_step=1280
+19:20:09 [INFO] [RL] PPO update #6 | ep=4 global_step=1280
+19:20:09 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1280
+19:20:09 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1280
+19:20:10 [DEBUG] RL → SHARP_LEFT v=0.00 w=1.80 steps=1285
+19:20:10 [DEBUG] RL → SHARP_LEFT v=0.00 w=1.80 steps=1285
+19:20:10 [DEBUG] RL → SHARP_RIGHT v=0.00 w=-1.80 steps=1290
+19:20:10 [DEBUG] RL → SHARP_RIGHT v=0.00 w=-1.80 steps=1290
+19:20:10 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1295
+19:20:10 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1295
+19:20:10 [WARNING] OBSTACLE FRONT_RIGHT | front=0.20m L=0.842 R=None
+19:20:10 [WARNING] OBSTACLE FRONT_RIGHT | front=0.20m L=0.842 R=None
+19:20:11 [INFO] Obstacle recovery done → MOVING
+19:20:11 [INFO] Obstacle recovery done → MOVING
+19:20:11 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1300
+19:20:11 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1300
+19:20:12 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1305
+19:20:12 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1305
+19:20:12 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1310
+19:20:12 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1310
+19:20:12 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=1315
+19:20:12 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=1315
+19:20:12 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1320
+19:20:12 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1320
+19:20:12 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1325
+19:20:12 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1325
+19:20:13 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=1330
+19:20:13 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=1330
+19:20:13 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1335
+19:20:13 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1335
+19:20:13 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1340
+19:20:13 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1340
+19:20:13 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1345
+19:20:13 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1345
+19:20:13 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1350
+19:20:13 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1350
+19:20:13 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1355
+19:20:13 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1355
+19:20:14 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=1360
+19:20:14 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=1360
+19:20:14 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1365
+19:20:14 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1365
+19:20:14 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1370
+19:20:14 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1370
+19:20:14 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1375
+19:20:14 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1375
+19:20:14 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1380
+19:20:14 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1380
+19:20:15 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1385
+19:20:15 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1385
+19:20:15 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1390
+19:20:15 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1390
+19:20:15 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=1395
+19:20:15 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=1395
+19:20:15 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1400
+19:20:15 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1400
+19:20:15 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1405
+19:20:15 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1405
+19:20:15 [WARNING] [RL] rollout_buffer.add error: index 128 is out of bounds for axis 0 with size 128
+19:20:15 [WARNING] [RL] rollout_buffer.add error: index 128 is out of bounds for axis 0 with size 128
+19:20:15 [WARNING] [RL] rollout_buffer.add error: index 128 is out of bounds for axis 0 with size 128
+19:20:15 [WARNING] [RL] rollout_buffer.add error: index 128 is out of bounds for axis 0 with size 128
+19:20:16 [INFO] [RL] PPO update #7 | ep=4 global_step=1410
+19:20:16 [INFO] [RL] PPO update #7 | ep=4 global_step=1410
+19:20:16 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1410
+19:20:16 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1410
+19:20:16 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1415
+19:20:16 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1415
+19:20:16 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1420
+19:20:16 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1420
+19:20:16 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1425
+19:20:16 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1425
+19:20:16 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1430
+19:20:16 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1430
+19:20:16 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1435
+19:20:16 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1435
+19:20:17 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1440
+19:20:17 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1440
+19:20:17 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1445
+19:20:17 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1445
+19:20:17 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1450
+19:20:17 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1450
+19:20:17 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1455
+19:20:17 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1455
+19:20:17 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1460
+19:20:17 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1460
+19:20:18 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1465
+19:20:18 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1465
+19:20:18 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1470
+19:20:18 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1470
+19:20:18 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1475
+19:20:18 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1475
+19:20:18 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1480
+19:20:18 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1480
+19:20:18 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1485
+19:20:18 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1485
+19:20:18 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1490
+19:20:18 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1490
+19:20:19 [DEBUG] RL → SHARP_LEFT v=0.00 w=1.80 steps=1495
+19:20:19 [DEBUG] RL → SHARP_LEFT v=0.00 w=1.80 steps=1495
+19:20:19 [INFO] [RL] Ep 5 | timeout | pasos=300 reward=41.0
+19:20:19 [INFO] [RL] Ep 5 | timeout | pasos=300 reward=41.0
+19:20:19 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1500
+19:20:19 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1500
+19:20:19 [INFO] [SESSION] Ep 17 | timeout | reward=41.0  steps=300  dur=18.2s  cps_totales=0
+19:20:19 [INFO] [SESSION] Ep 17 | timeout | reward=41.0  steps=300  dur=18.2s  cps_totales=0
+19:20:19 [INFO] [RL] Modelo guardado: models/ppo_turtlebot.zip
+19:20:19 [INFO] [RL] Modelo guardado: models/ppo_turtlebot.zip
+19:20:19 [INFO] [RECOVERY] backup=0.3s  turn=0.5s
+19:20:19 [INFO] [RECOVERY] backup=0.3s  turn=0.5s
+19:20:20 [INFO] [RECOVERY] done
+19:20:20 [INFO] [RECOVERY] done
+19:20:20 [INFO] [SESSION] ── Episodio 19 iniciando ──
+19:20:20 [INFO] [SESSION] ── Episodio 19 iniciando ──
+19:20:21 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1500
+19:20:21 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1500
+19:20:21 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1505
+19:20:21 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1505
+19:20:21 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1510
+19:20:21 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1510
+19:20:21 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1515
+19:20:21 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1515
+19:20:21 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1520
+19:20:21 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1520
+19:20:22 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1525
+19:20:22 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1525
+19:20:22 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1530
+19:20:22 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1530
+19:20:22 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1535
+19:20:22 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1535
+19:20:22 [WARNING] OBSTACLE FRONT_LEFT | front=0.17m L=0.86 R=0.754
+19:20:22 [WARNING] OBSTACLE FRONT_LEFT | front=0.17m L=0.86 R=0.754
+19:20:23 [INFO] Obstacle recovery done → MOVING
+19:20:23 [INFO] Obstacle recovery done → MOVING
+19:20:23 [WARNING] [RL] train error: 
+19:20:23 [WARNING] [RL] train error: 
+19:20:23 [INFO] [RL] Modelo guardado: models/ppo_turtlebot.zip
+19:20:23 [INFO] [RL] Modelo guardado: models/ppo_turtlebot.zip
+19:20:23 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1540
+19:20:23 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1540
+19:20:24 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1545
+19:20:24 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1545
+19:20:24 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1550
+19:20:24 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1550
+19:20:24 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1555
+19:20:24 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1555
+19:20:24 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1560
+19:20:24 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1560
+19:20:24 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1565
+19:20:24 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1565
+19:20:25 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1570
+19:20:25 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1570
+19:20:25 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1575
+19:20:25 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1575
+19:20:25 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1580
+19:20:25 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1580
+19:20:25 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1585
+19:20:25 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1585
+19:20:25 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1590
+19:20:25 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1590
+19:20:25 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1595
+19:20:25 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1595
+19:20:26 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1600
+19:20:26 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1600
+19:20:26 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1605
+19:20:26 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1605
+19:20:26 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1610
+19:20:26 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1610
+19:20:26 [DEBUG] RL → SHARP_RIGHT v=0.00 w=-1.80 steps=1615
+19:20:26 [DEBUG] RL → SHARP_RIGHT v=0.00 w=-1.80 steps=1615
+19:20:26 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1620
+19:20:26 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1620
+19:20:26 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1625
+19:20:26 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1625
+19:20:27 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1630
+19:20:27 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1630
+19:20:27 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1635
+19:20:27 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1635
+19:20:27 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1640
+19:20:27 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1640
+19:20:27 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1645
+19:20:27 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1645
+19:20:27 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1650
+19:20:27 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1650
+19:20:27 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1655
+19:20:27 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1655
+19:20:28 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1660
+19:20:28 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1660
+19:20:28 [WARNING] [RL] rollout_buffer.add error: index 128 is out of bounds for axis 0 with size 128
+19:20:28 [WARNING] [RL] rollout_buffer.add error: index 128 is out of bounds for axis 0 with size 128
+19:20:28 [INFO] [RL] PPO update #8 | ep=5 global_step=1665
+19:20:28 [INFO] [RL] PPO update #8 | ep=5 global_step=1665
+19:20:28 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1665
+19:20:28 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1665
+19:20:28 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1670
+19:20:28 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1670
+19:20:28 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1675
+19:20:28 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1675
+19:20:29 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1680
+19:20:29 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1680
+19:20:29 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1685
+19:20:29 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1685
+19:20:29 [DEBUG] RL → SHARP_LEFT v=0.00 w=1.80 steps=1690
+19:20:29 [DEBUG] RL → SHARP_LEFT v=0.00 w=1.80 steps=1690
+19:20:29 [WARNING] OBSTACLE FRONT_LEFT | front=0.23m L=0.718 R=0.322
+19:20:29 [WARNING] OBSTACLE FRONT_LEFT | front=0.23m L=0.718 R=0.322
+19:20:30 [INFO] Obstacle recovery done → MOVING
+19:20:30 [INFO] Obstacle recovery done → MOVING
+19:20:31 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1695
+19:20:31 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1695
+19:20:31 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1700
+19:20:31 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1700
+19:20:31 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=1705
+19:20:31 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=1705
+19:20:31 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1710
+19:20:31 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1710
+19:20:31 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1715
+19:20:31 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1715
+19:20:31 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1720
+19:20:31 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1720
+19:20:32 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1725
+19:20:32 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1725
+19:20:32 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=1730
+19:20:32 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=1730
+19:20:32 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1735
+19:20:32 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1735
+19:20:32 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1740
+19:20:32 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1740
+19:20:32 [WARNING] OBSTACLE FRONT_LEFT | front=0.19m L=None R=0.474
+19:20:32 [WARNING] OBSTACLE FRONT_LEFT | front=0.19m L=None R=0.474
+19:20:33 [INFO] Obstacle recovery done → MOVING
+19:20:33 [INFO] Obstacle recovery done → MOVING
+19:20:34 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1745
+19:20:34 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1745
+19:20:34 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1750
+19:20:34 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1750
+19:20:34 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1755
+19:20:34 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1755
+19:20:34 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1760
+19:20:34 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1760
+19:20:34 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1765
+19:20:34 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1765
+19:20:35 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1770
+19:20:35 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1770
+19:20:35 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1775
+19:20:35 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1775
+19:20:35 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1780
+19:20:35 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1780
+19:20:35 [DEBUG] RL → SHARP_RIGHT v=0.00 w=-1.80 steps=1785
+19:20:35 [DEBUG] RL → SHARP_RIGHT v=0.00 w=-1.80 steps=1785
+19:20:35 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1790
+19:20:35 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1790
+19:20:35 [WARNING] [RL] train error: 
+19:20:35 [WARNING] [RL] train error: 
+19:20:36 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1795
+19:20:36 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1795
+19:20:36 [INFO] [RL] Ep 6 | timeout | pasos=300 reward=42.0
+19:20:36 [INFO] [RL] Ep 6 | timeout | pasos=300 reward=42.0
+19:20:36 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1800
+19:20:36 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1800
+19:20:36 [INFO] [SESSION] Ep 19 | timeout | reward=42.0  steps=300  dur=15.3s  cps_totales=0
+19:20:36 [INFO] [SESSION] Ep 19 | timeout | reward=42.0  steps=300  dur=15.3s  cps_totales=0
+19:20:36 [INFO] [RL] Modelo guardado: models/ppo_turtlebot.zip
+19:20:36 [INFO] [RL] Modelo guardado: models/ppo_turtlebot.zip
+19:20:36 [INFO] [RECOVERY] backup=0.3s  turn=0.5s
+19:20:36 [INFO] [RECOVERY] backup=0.3s  turn=0.5s
+19:20:37 [INFO] [RECOVERY] done
+19:20:37 [INFO] [RECOVERY] done
+19:20:38 [INFO] [SESSION] ── Episodio 21 iniciando ──
+19:20:38 [INFO] [SESSION] ── Episodio 21 iniciando ──
+19:20:38 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1800
+19:20:38 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1800
+19:20:38 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1805
+19:20:38 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1805
+19:20:38 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1810
+19:20:38 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1810
+19:20:38 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1815
+19:20:38 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1815
+19:20:38 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1820
+19:20:38 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1820
+19:20:39 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1825
+19:20:39 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1825
+19:20:39 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1830
+19:20:39 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1830
+19:20:39 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1835
+19:20:39 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1835
+19:20:39 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1840
+19:20:39 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1840
+19:20:39 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1845
+19:20:39 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1845
+19:20:40 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1850
+19:20:40 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1850
+19:20:40 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1855
+19:20:40 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1855
+19:20:40 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1860
+19:20:40 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1860
+19:20:40 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=1865
+19:20:40 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=1865
+19:20:40 [WARNING] OBSTACLE FRONT_LEFT | front=0.22m L=None R=0.478
+19:20:40 [WARNING] OBSTACLE FRONT_LEFT | front=0.22m L=None R=0.478
+19:20:42 [INFO] Obstacle recovery done → MOVING
+19:20:42 [INFO] Obstacle recovery done → MOVING
+19:20:42 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1870
+19:20:42 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1870
+19:20:42 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1875
+19:20:42 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1875
+19:20:42 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1880
+19:20:42 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1880
+19:20:42 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1885
+19:20:42 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1885
+19:20:42 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1890
+19:20:42 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1890
+19:20:43 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=1895
+19:20:43 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=1895
+19:20:43 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1900
+19:20:43 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1900
+19:20:43 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1905
+19:20:43 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=1905
+19:20:43 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1910
+19:20:43 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1910
+19:20:43 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1915
+19:20:43 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1915
+19:20:44 [INFO] [RL] PPO update #9 | ep=6 global_step=1920
+19:20:44 [INFO] [RL] PPO update #9 | ep=6 global_step=1920
+19:20:44 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=1920
+19:20:44 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=1920
+19:20:44 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1925
+19:20:44 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1925
+19:20:44 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1930
+19:20:44 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1930
+19:20:44 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1935
+19:20:44 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1935
+19:20:45 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1940
+19:20:45 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1940
+19:20:45 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1945
+19:20:45 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1945
+19:20:45 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1950
+19:20:45 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1950
+19:20:45 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1955
+19:20:45 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1955
+19:20:45 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1960
+19:20:45 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1960
+19:20:46 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1965
+19:20:46 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1965
+19:20:46 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=1970
+19:20:46 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=1970
+19:20:46 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1975
+19:20:46 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1975
+19:20:46 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1980
+19:20:46 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1980
+19:20:46 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1985
+19:20:46 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1985
+19:20:47 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1990
+19:20:47 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=1990
+19:20:47 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=1995
+19:20:47 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=1995
+19:20:47 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2000
+19:20:47 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2000
+19:20:47 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2005
+19:20:47 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2005
+19:20:47 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=2010
+19:20:47 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=2010
+19:20:48 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2015
+19:20:48 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2015
+19:20:48 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2020
+19:20:48 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2020
+19:20:48 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2025
+19:20:48 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2025
+19:20:48 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2030
+19:20:48 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2030
+19:20:48 [WARNING] OBSTACLE FRONT_RIGHT | front=0.32m L=1.37 R=0.172
+19:20:48 [WARNING] OBSTACLE FRONT_RIGHT | front=0.32m L=1.37 R=0.172
+19:20:49 [INFO] Obstacle recovery done → MOVING
+19:20:49 [INFO] Obstacle recovery done → MOVING
+19:20:50 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=2035
+19:20:50 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=2035
+19:20:50 [DEBUG] RL → SHARP_RIGHT v=0.00 w=-1.80 steps=2040
+19:20:50 [DEBUG] RL → SHARP_RIGHT v=0.00 w=-1.80 steps=2040
+19:20:50 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=2045
+19:20:50 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=2045
+19:20:50 [WARNING] OBSTACLE FRONT_LEFT | front=0.34m L=1.178 R=0.335
+19:20:50 [WARNING] OBSTACLE FRONT_LEFT | front=0.34m L=1.178 R=0.335
+19:20:51 [INFO] Obstacle recovery done → MOVING
+19:20:51 [INFO] Obstacle recovery done → MOVING
+19:20:51 [WARNING] OBSTACLE FRONT_RIGHT | front=0.35m L=1.494 R=None
+19:20:51 [WARNING] OBSTACLE FRONT_RIGHT | front=0.35m L=1.494 R=None
+19:20:52 [INFO] [RL] PPO update #10 | ep=6 global_step=2048
+19:20:52 [INFO] [RL] PPO update #10 | ep=6 global_step=2048
+19:20:52 [INFO] [RL] Modelo guardado: models/ppo_turtlebot.zip
+19:20:52 [INFO] [RL] Modelo guardado: models/ppo_turtlebot.zip
+19:20:53 [INFO] Obstacle recovery done → MOVING
+19:20:53 [INFO] Obstacle recovery done → MOVING
+19:20:53 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2050
+19:20:53 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2050
+19:20:53 [WARNING] OBSTACLE FRONT_RIGHT | front=0.34m L=1.546 R=None
+19:20:53 [WARNING] OBSTACLE FRONT_RIGHT | front=0.34m L=1.546 R=None
+19:20:54 [INFO] Obstacle recovery done → MOVING
+19:20:54 [INFO] Obstacle recovery done → MOVING
+19:20:54 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=2055
+19:20:54 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=2055
+19:20:55 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2060
+19:20:55 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2060
+19:20:55 [INFO] RED → STOPPED
+19:20:55 [INFO] RED → STOPPED
+19:20:57 [WARNING] OBSTACLE FRONT_RIGHT | front=0.27m L=0.862 R=1.202
+19:20:57 [WARNING] OBSTACLE FRONT_RIGHT | front=0.27m L=0.862 R=1.202
+19:20:58 [INFO] Obstacle recovery done → MOVING
+19:20:58 [INFO] Obstacle recovery done → MOVING
+19:20:58 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2065
+19:20:58 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2065
+19:20:58 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2070
+19:20:58 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2070
+19:20:59 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2075
+19:20:59 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2075
+19:20:59 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=2080
+19:20:59 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=2080
+19:20:59 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2085
+19:20:59 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2085
+19:20:59 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2090
+19:20:59 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2090
+19:20:59 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=2095
+19:20:59 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=2095
+19:21:00 [INFO] [RL] Ep 7 | timeout | pasos=300 reward=44.0
+19:21:00 [INFO] [RL] Ep 7 | timeout | pasos=300 reward=44.0
+19:21:00 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2100
+19:21:00 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2100
+19:21:00 [INFO] [SESSION] Ep 21 | timeout | reward=44.0  steps=300  dur=22.1s  cps_totales=0
+19:21:00 [INFO] [SESSION] Ep 21 | timeout | reward=44.0  steps=300  dur=22.1s  cps_totales=0
+19:21:00 [INFO] [RL] Modelo guardado: models/ppo_turtlebot.zip
+19:21:00 [INFO] [RL] Modelo guardado: models/ppo_turtlebot.zip
+19:21:00 [INFO] [RECOVERY] backup=0.3s  turn=0.5s
+19:21:00 [INFO] [RECOVERY] backup=0.3s  turn=0.5s
+19:21:01 [INFO] [RECOVERY] done
+19:21:01 [INFO] [RECOVERY] done
+19:21:01 [INFO] [SESSION] ── Episodio 23 iniciando ──
+19:21:01 [INFO] [SESSION] ── Episodio 23 iniciando ──
+19:21:01 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2100
+19:21:01 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2100
+19:21:02 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2105
+19:21:02 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2105
+19:21:02 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2110
+19:21:02 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2110
+19:21:02 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2115
+19:21:02 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2115
+19:21:02 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2120
+19:21:02 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2120
+19:21:03 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=2125
+19:21:03 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=2125
+19:21:03 [WARNING] OBSTACLE FRONT_LEFT | front=0.28m L=1.368 R=0.222
+19:21:03 [WARNING] OBSTACLE FRONT_LEFT | front=0.28m L=1.368 R=0.222
+19:21:04 [INFO] Obstacle recovery done → MOVING
+19:21:04 [INFO] Obstacle recovery done → MOVING
+19:21:04 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2130
+19:21:04 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2130
+19:21:04 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=2135
+19:21:04 [DEBUG] RL → GENTLE_RIGHT v=0.25 w=-0.80 steps=2135
+19:21:04 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2140
+19:21:04 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2140
+19:21:05 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=2145
+19:21:05 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=2145
+19:21:05 [WARNING] OBSTACLE FRONT_LEFT | front=0.18m L=2.06 R=0.728
+19:21:05 [WARNING] OBSTACLE FRONT_LEFT | front=0.18m L=2.06 R=0.728
+19:21:06 [INFO] Obstacle recovery done → MOVING
+19:21:06 [INFO] Obstacle recovery done → MOVING
+19:21:06 [WARNING] OBSTACLE FRONT_LEFT | front=0.20m L=2.908 R=1.848
+19:21:06 [WARNING] OBSTACLE FRONT_LEFT | front=0.20m L=2.908 R=1.848
+19:21:08 [INFO] Obstacle recovery done → MOVING
+19:21:08 [INFO] Obstacle recovery done → MOVING
+19:21:08 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2150
+19:21:08 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2150
+19:21:08 [WARNING] OBSTACLE FRONT_RIGHT | front=0.21m L=None R=None
+19:21:08 [WARNING] OBSTACLE FRONT_RIGHT | front=0.21m L=None R=None
+19:21:09 [INFO] Obstacle recovery done → MOVING
+19:21:09 [INFO] Obstacle recovery done → MOVING
+19:21:09 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2155
+19:21:09 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2155
+19:21:09 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2160
+19:21:09 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2160
+19:21:09 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2165
+19:21:09 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2165
+19:21:10 [WARNING] OBSTACLE FRONT_RIGHT | front=0.27m L=2.344 R=5.728
+19:21:10 [WARNING] OBSTACLE FRONT_RIGHT | front=0.27m L=2.344 R=5.728
+19:21:11 [INFO] Obstacle recovery done → MOVING
+19:21:11 [INFO] Obstacle recovery done → MOVING
+19:21:11 [WARNING] OBSTACLE FRONT_RIGHT | front=0.28m L=0.616 R=5.016
+19:21:11 [WARNING] OBSTACLE FRONT_RIGHT | front=0.28m L=0.616 R=5.016
+19:21:12 [INFO] Obstacle recovery done → MOVING
+19:21:12 [INFO] Obstacle recovery done → MOVING
+19:21:12 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2170
+19:21:12 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2170
+19:21:12 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2175
+19:21:12 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2175
+19:21:13 [WARNING] [RL] rollout_buffer.add error: index 128 is out of bounds for axis 0 with size 128
+19:21:13 [WARNING] [RL] rollout_buffer.add error: index 128 is out of bounds for axis 0 with size 128
+19:21:13 [WARNING] [RL] rollout_buffer.add error: index 128 is out of bounds for axis 0 with size 128
+19:21:13 [WARNING] [RL] rollout_buffer.add error: index 128 is out of bounds for axis 0 with size 128
+19:21:13 [WARNING] [RL] rollout_buffer.add error: index 128 is out of bounds for axis 0 with size 128
+19:21:13 [WARNING] [RL] rollout_buffer.add error: index 128 is out of bounds for axis 0 with size 128
+19:21:13 [WARNING] [RL] rollout_buffer.add error: index 128 is out of bounds for axis 0 with size 128
+19:21:13 [WARNING] [RL] rollout_buffer.add error: index 128 is out of bounds for axis 0 with size 128
+19:21:13 [INFO] [RL] PPO update #11 | ep=7 global_step=2180
+19:21:13 [INFO] [RL] PPO update #11 | ep=7 global_step=2180
+19:21:13 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2180
+19:21:13 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2180
+19:21:13 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2185
+19:21:13 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2185
+19:21:13 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2190
+19:21:13 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2190
+19:21:13 [WARNING] OBSTACLE FRONT_LEFT | front=0.29m L=1.558 R=0.524
+19:21:13 [WARNING] OBSTACLE FRONT_LEFT | front=0.29m L=1.558 R=0.524
+19:21:15 [INFO] Obstacle recovery done → MOVING
+19:21:15 [INFO] Obstacle recovery done → MOVING
+19:21:15 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2195
+19:21:15 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2195
+19:21:15 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2200
+19:21:15 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2200
+19:21:15 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2205
+19:21:15 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2205
+19:21:15 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2210
+19:21:15 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2210
+19:21:15 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2215
+19:21:15 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2215
+19:21:16 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2220
+19:21:16 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2220
+19:21:16 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2225
+19:21:16 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2225
+19:21:16 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2230
+19:21:16 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2230
+19:21:16 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2235
+19:21:16 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2235
+19:21:16 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=2240
+19:21:16 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=2240
+19:21:17 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=2245
+19:21:17 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=2245
+19:21:17 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2250
+19:21:17 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2250
+19:21:17 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2255
+19:21:17 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2255
+19:21:17 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2260
+19:21:17 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2260
+19:21:17 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2265
+19:21:17 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2265
+19:21:18 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2270
+19:21:18 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2270
+19:21:18 [INFO] QR: '476057' (1/3)
+19:21:18 [INFO] QR: '476057' (1/3)
+19:21:18 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2275
+19:21:18 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2275
+19:21:18 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2280
+19:21:18 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2280
+19:21:18 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2285
+19:21:18 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2285
+19:21:18 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2290
+19:21:18 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2290
+19:21:19 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2295
+19:21:19 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2295
+19:21:19 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2300
+19:21:19 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2300
+19:21:19 [WARNING] [RL] train error: 
+19:21:19 [WARNING] [RL] train error: 
+19:21:19 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2305
+19:21:19 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2305
+19:21:19 [DEBUG] RL → SHARP_LEFT v=0.00 w=1.80 steps=2310
+19:21:19 [DEBUG] RL → SHARP_LEFT v=0.00 w=1.80 steps=2310
+19:21:19 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2315
+19:21:19 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2315
+19:21:19 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2320
+19:21:19 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2320
+19:21:20 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2325
+19:21:20 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2325
+19:21:20 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2330
+19:21:20 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2330
+19:21:20 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2335
+19:21:20 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2335
+19:21:20 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2340
+19:21:20 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2340
+19:21:20 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2345
+19:21:20 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2345
+19:21:21 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2350
+19:21:21 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2350
+19:21:21 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=2355
+19:21:21 [DEBUG] RL → FORWARD v=0.40 w=0.00 steps=2355
+19:21:21 [DEBUG] RL → SHARP_RIGHT v=0.00 w=-1.80 steps=2360
+19:21:21 [DEBUG] RL → SHARP_RIGHT v=0.00 w=-1.80 steps=2360
+19:21:21 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2365
+19:21:21 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2365
+19:21:21 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2370
+19:21:21 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2370
+19:21:21 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2375
+19:21:21 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2375
+19:21:22 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2380
+19:21:22 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2380
+19:21:22 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2385
+19:21:22 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2385
+19:21:22 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2390
+19:21:22 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2390
+19:21:22 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2395
+19:21:22 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2395
+19:21:22 [INFO] [RL] Ep 8 | timeout | pasos=300 reward=68.0
+19:21:22 [INFO] [RL] Ep 8 | timeout | pasos=300 reward=68.0
+19:21:22 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2400
+19:21:22 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2400
+19:21:22 [INFO] [SESSION] Ep 23 | timeout | reward=68.0  steps=300  dur=20.9s  cps_totales=1
+19:21:22 [INFO] [SESSION] Ep 23 | timeout | reward=68.0  steps=300  dur=20.9s  cps_totales=1
+19:21:22 [INFO] [RL] Modelo guardado: models/ppo_turtlebot.zip
+19:21:22 [INFO] [RL] Modelo guardado: models/ppo_turtlebot.zip
+19:21:23 [INFO] [RECOVERY] backup=0.3s  turn=0.5s
+19:21:23 [INFO] [RECOVERY] backup=0.3s  turn=0.5s
+19:21:23 [INFO] [RECOVERY] done
+19:21:23 [INFO] [RECOVERY] done
+19:21:24 [INFO] [SESSION] ── Episodio 25 iniciando ──
+19:21:24 [INFO] [SESSION] ── Episodio 25 iniciando ──
+19:21:24 [WARNING] OBSTACLE FRONT_RIGHT | front=0.28m L=0.29 R=0.295
+19:21:24 [WARNING] OBSTACLE FRONT_RIGHT | front=0.28m L=0.29 R=0.295
+19:21:25 [INFO] Obstacle recovery done → MOVING
+19:21:25 [INFO] Obstacle recovery done → MOVING
+19:21:26 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2400
+19:21:26 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2400
+19:21:26 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2405
+19:21:26 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2405
+19:21:26 [WARNING] OBSTACLE FRONT_RIGHT | front=0.26m L=0.242 R=1.134
+19:21:26 [WARNING] OBSTACLE FRONT_RIGHT | front=0.26m L=0.242 R=1.134
+19:21:27 [INFO] Obstacle recovery done → MOVING
+19:21:27 [INFO] Obstacle recovery done → MOVING
+19:21:27 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2410
+19:21:27 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2410
+19:21:27 [WARNING] OBSTACLE FRONT_LEFT | front=0.20m L=0.246 R=0.214
+19:21:27 [WARNING] OBSTACLE FRONT_LEFT | front=0.20m L=0.246 R=0.214
+19:21:29 [INFO] Obstacle recovery done → MOVING
+19:21:29 [INFO] Obstacle recovery done → MOVING
+19:21:29 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2415
+19:21:29 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2415
+19:21:29 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2420
+19:21:29 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2420
+19:21:29 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2425
+19:21:29 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2425
+19:21:29 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2430
+19:21:29 [DEBUG] RL → GENTLE_LEFT v=0.25 w=0.80 steps=2430
+19:21:29 [WARNING] OBSTACLE FRONT_RIGHT | front=0.19m L=0.225 R=0.431
+19:21:29 [WARNING] OBSTACLE FRONT_RIGHT | front=0.19m L=0.225 R=0.431
+19:21:30 [INFO] [RL] PPO update #12 | ep=8 global_step=2432
+19:21:30 [INFO] [RL] PPO update #12 | ep=8 global_step=2432
+19:21:31 [INFO] 
+[SESSION] Ctrl+C — cerrando limpiamente...
+19:21:31 [INFO] 
+[SESSION] Ctrl+C — cerrando limpiamente...
+19:21:31 [INFO] [RL] Modelo guardado: models/ppo_turtlebot.zip
+19:21:31 [INFO] [RL] Modelo guardado: models/ppo_turtlebot.zip
+19:21:31 [INFO] Controller stopped. Checkpoints: ['476057']
+19:21:31 [INFO] Controller stopped. Checkpoints: ['476057']
+19:21:31 [INFO] 
+[SESSION] ════ Sesión terminada ════
+  Episodios esta sesión : 8
+  Pasos RL esta sesión  : 2400
+  Checkpoints           : 1
+  Duración              : 3.3 min
+  Total histórico       : 16 eps | 4800 pasos RL
+  Stats guardadas en    : models/session_stats.json
+19:21:31 [INFO] 
+[SESSION] ════ Sesión terminada ════
+  Episodios esta sesión : 8
+  Pasos RL esta sesión  : 2400
+  Checkpoints           : 1
+  Duración              : 3.3 min
+  Total histórico       : 16 eps | 4800 pasos RL
+  Stats guardadas en    : models/session_stats.json

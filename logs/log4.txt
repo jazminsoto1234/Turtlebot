@@ -1,0 +1,36 @@
+18:00:38 [INFO] [RL] Cargando modelo PPO: models/ppo_turtlebot.zip
+18:00:40 [INFO] [MAIN] RL agent activo — aprendizaje online habilitado
+18:00:40 [INFO] Controller threads started.
+18:00:40 [INFO] Controller running. Q para salir.
+18:00:40 [INFO] Handshake → ('192.168.0.103', 6000)
+18:00:40 [INFO] Paired with 'turtlebot4_lite_1'
+18:00:40 [INFO] Receiving telemetry…
+QFontDatabase: Cannot find font directory /home/joel/Proyectos/computer_vision/turtlebot_4/venv/lib/python3.14/site-packages/cv2/qt/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+QFontDatabase: Cannot find font directory /home/joel/Proyectos/computer_vision/turtlebot_4/venv/lib/python3.14/site-packages/cv2/qt/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+QFontDatabase: Cannot find font directory /home/joel/Proyectos/computer_vision/turtlebot_4/venv/lib/python3.14/site-packages/cv2/qt/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+QFontDatabase: Cannot find font directory /home/joel/Proyectos/computer_vision/turtlebot_4/venv/lib/python3.14/site-packages/cv2/qt/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+QFontDatabase: Cannot find font directory /home/joel/Proyectos/computer_vision/turtlebot_4/venv/lib/python3.14/site-packages/cv2/qt/fonts.
+Note that Qt no longer ships fonts. Deploy some (from https://dejavu-fonts.github.io/ for example) or switch to fontconfig.
+18:00:41 [INFO] [RL] Modelo guardado: models/ppo_turtlebot.zip
+18:00:41 [INFO] Controller stopped. Checkpoints: []
+Traceback (most recent call last):
+  File "/home/joel/Proyectos/computer_vision/turtlebot_4/main.py", line 449, in <module>
+    AutonomousController(cfg).run()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/joel/Proyectos/computer_vision/turtlebot_4/main.py", line 438, in run
+    if self.step():
+       ~~~~~~~~~^^
+  File "/home/joel/Proyectos/computer_vision/turtlebot_4/main.py", line 385, in step
+    self._decide(frame, scan)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/joel/Proyectos/computer_vision/turtlebot_4/main.py", line 237, in _decide
+    self._draw_obstacle_hud(obs_report)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/home/joel/Proyectos/computer_vision/turtlebot_4/main.py", line 361, in _draw_obstacle_hud
+    f"ε={self._rl.epsilon:.2f} s={self._rl.steps}",
+         ^^^^^^^^^^^^^^^^
+AttributeError: 'RLAgent' object has no attribute 'epsilon'

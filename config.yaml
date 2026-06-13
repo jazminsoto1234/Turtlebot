@@ -1,0 +1,121 @@
+robot:
+  ip: "192.168.0.103"
+  data_port: 6000        # robot → client (telemetry)
+  control_port: 5007     # client → robot (cmd_vel)
+  pairing_code: "ROBOT_A_42"
+  name: "turtlebot4_lite_1"
+  domain_id: 4
+
+movement:
+  linear_speed: 0.40     # m/s — usado por reglas duras (semáforo, obstáculo)
+  angular_speed: 1.80    # rad/s — usado por reglas duras
+  send_hz: 50            # frecuencia de envío de comandos de velocidad
+  # Velocidades para cada acción del agente RL (linear m/s, angular rad/s)
+  rl_actions:
+    - [0.40,  0.00]   # 0: FORWARD
+    - [0.25,  0.80]   # 1: GENTLE_LEFT  (curva suave izquierda)
+    - [0.25, -0.80]   # 2: GENTLE_RIGHT (curva suave derecha)
+    - [0.00,  1.80]   # 3: SHARP_LEFT   (giro en seco izquierda)
+    - [0.00, -1.80]   # 4: SHARP_RIGHT  (giro en seco derecha)
+
+traffic_light:
+  red_stop_seconds: 3.0
+  min_contour_area: 500  # px² — ignore small blobs
+  # HSV ranges (OpenCV: H 0-179, S 0-255, V 0-255)
+  hsv_red_lower1: [0,   120, 70]
+  hsv_red_upper1: [10,  255, 255]
+  hsv_red_lower2: [160, 120, 70]   # red wraps around 180°
+  hsv_red_upper2: [179, 255, 255]
+  hsv_green_lower: [40,  60, 60]
+  hsv_green_upper: [90, 255, 255]
+
+arrow:
+  # Área mínima como fracción del frame completo (0.0–1.0).
+  # Reemplaza el área absoluta — funciona igual con flecha cerca o lejos.
+  # 0.003 = al menos 0.3% del frame (p.ej. 185 px² en 320x192, 614 px² en 640x360)
+  min_area_fraction: 0.003
+  # Fracción mínima de asimetría izq/der del pixel-split para decidir dirección.
+  # Bajar si no clasifica; subir si hay falsos positivos de dirección.
+  split_threshold: 0.08
+  # Fracción mínima del ancho del bbox que debe desplazarse el notch de la cola.
+  # Bajar si no detecta dirección por hull defects; subir si hay confusión.
+  defect_offset_fraction: 0.15
+  # Solo analizar la parte inferior del frame (flechas están en el piso).
+  # 0.5 = mitad inferior, 0.6 = 40% inferior, 1.0 = frame completo.
+  roi_bottom_fraction: 0.6
+  # Rango HSV del color de las flechas (amarillo por defecto)
+  # Para cambiar color: ajustar lower/upper. Ej. azul: [100,150,50] / [130,255,255]
+  hsv_lower: [18, 100, 100]
+  hsv_upper: [35, 255, 255]
+
+qr:
+  max_checkpoints: 3
+
+# Color de las paredes del circuito — usado para detección visual como respaldo al LIDAR.
+# Si las paredes son blancas/grises deja wall_detection_enabled en false.
+# Para activar: wall_detection_enabled: true y ajustar el rango HSV de la pared.
+walls:
+  detection_enabled: false
+  # Rango HSV de la pared (ejemplo: pared blanca/gris claro)
+  hsv_lower: [0,  0,  170]
+  hsv_upper: [179, 40, 255]
+  # Fracción mínima de píxeles de pared en la franja inferior de la imagen para
+  # considerar que hay una pared cerca (0.0 – 1.0)
+  min_fill_ratio: 0.40
+  # Solo se analiza esta franja vertical de la imagen (porcentaje desde abajo)
+  scan_strip_pct: 0.30
+
+rl:
+  enabled: true
+  image_size: 64             # resolución de la imagen de entrada al agente (NxN)
+  step_interval: 5           # decide cada N pasos de control (50 Hz / 5 = 10 Hz)
+  max_episode_steps: 300     # episodio virtual termina a los N pasos RL (~30 s)
+  model_path: "models/ppo_turtlebot.zip"
+  save_every_steps: 500      # guardar modelo cada N pasos RL globales
+
+  # ── Hiperparámetros PPO ──────────────────────────────────────────────────
+  n_steps: 128               # pasos recolectados antes de cada actualización
+  batch_size: 32             # mini-batch para el update
+  n_epochs: 4                # épocas PPO por actualización
+  gamma: 0.99                # factor de descuento
+  gae_lambda: 0.95           # factor λ para Generalized Advantage Estimation
+  learning_rate: 0.0003
+  clip_range: 0.20           # clip del ratio de política (estabilidad)
+  ent_coef: 0.01             # coeficiente de entropía (incentiva exploración)
+
+  # ── Función de recompensa ────────────────────────────────────────────────
+  # Ajustar aquí sin tocar código. Observar logs/run_*.txt para guiarse.
+  reward:
+    forward_step: 0.15       # pequeña recompensa por avanzar
+    spin_penalty: 0.05       # penalizar girar en seco (evita círculos)
+    proximity_penalty: 2.00  # penalización proporcional al acercarse al frente
+    collision_penalty: 10.00 # colisión → episodio termina
+    arrow_reward: 2.00       # seguir la flecha correctamente
+    arrow_penalty: 0.50      # ignorar o contradecir la flecha
+    red_light_penalty: 2.00  # avanzar con semáforo rojo
+    checkpoint_reward: 25.00 # QR nuevo detectado
+
+obstacle:
+  front_min_dist: 0.35      # m — frena si hay algo a menos de esto al frente
+  side_min_dist: 0.20       # m — corrige si hay algo a menos de esto a los lados
+  front_cone_deg: 20        # ± grados del eje frontal (más estrecho = menos falsos positivos)
+  side_cone_deg: 15         # ± grados alrededor de ±90°
+  min_range: 0.10           # m — ignorar lecturas menores (reflecciones propias del robot)
+  backup_speed: -0.15       # m/s al dar marcha atrás
+  backup_seconds: 0.30      # tiempo de marcha atrás antes de girar
+  turn_seconds: 1.00        # tiempo girando después del backup
+  side_correct_w: 0.60      # rad/s de corrección suave para obstáculos laterales (sin frenar)
+  min_valid_readings: 5     # mínimo de lecturas válidas para confiar en un sector
+
+  # ── Capa de seguridad dura (anti-colisión) ───────────────────────────────
+  # Esta capa CLAMPA la velocidad que sale (venga del RL o del fallback) según
+  # el LIDAR, sin importar qué decida el agente. Evita que el robot se choque.
+  safety_enabled: true
+  # Zona de frenado progresivo: entre slow_dist y front_min_dist la velocidad
+  # lineal se reduce proporcionalmente hasta 0. Da margen antes del backup.
+  slow_dist: 0.60           # m — empieza a frenar al acercarse a esto al frente
+  # Si NO hay datos de LIDAR (scan=None o sector sin lecturas válidas), avanzar
+  # a esta velocidad reducida en vez de a velocidad completa (ir a ciegas = peligro).
+  blind_linear_speed: 0.12  # m/s — velocidad máxima cuando no se confía en el LIDAR
+  # Tiempo máximo sin recibir un SCAN antes de considerar el LIDAR caído (s).
+  scan_timeout: 0.5
